@@ -1,0 +1,71 @@
+/* Container principal */
+.pieces-container {
+  width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+/* Titre */
+.pieces-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1976d2;
+}
+
+/* Liste des pièces */
+.pieces-list {
+  list-style: none;
+  padding: 0;
+}
+
+.pieces-list li {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #fff;
+}
+
+/* Nom de la pièce */
+.piece-name {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Liste des équipements */
+.equipements-list {
+  list-style: disc;
+  margin-left: 20px;
+  margin-top: 5px;
+}
+
+.equipements-list li {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Boutons (modifier, supprimer) si nécessaire */
+button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button.edit {
+  background-color: #28a745;
+  color: white;
+}
+
+button.delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.85;
+}

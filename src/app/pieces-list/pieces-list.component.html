@@ -1,0 +1,19 @@
+<h2>Liste des Pièces</h2>
+<button (click)="ajouterPiece()">➕ Ajouter une pièce</button>
+
+
+<ul>
+  <li *ngFor="let piece of pieces">
+    <strong>{{ piece.nom }}</strong>
+
+    <ul *ngIf="piece.equipements?.length">
+      <li *ngFor="let eq of piece.equipements">
+        {{ eq.nom }} - {{ eq.etat ? 'ON' : 'OFF' }}
+      </li>
+    </ul>
+
+    <p *ngIf="!piece.equipements?.length">
+      Aucun équipement
+    </p>
+  </li>
+</ul>
